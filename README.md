@@ -2,7 +2,8 @@
 
 A tiny 2D platformer made in **Godot 4.7** with GDScript. Run, jump, grab coins, and try not to get squished by the slimes or poked by the spikes!
 
-### 🎮 [Play it in your browser here!](YOUR_ITCH_IO_LINK_HERE)
+
+its a very short game like 2 sec to beat it 
 
 No download needed. It runs right in the browser. Click the game once so it can see your keyboard, then you're 
 

@@ -48,26 +48,7 @@ This is a small side-scrolling platformer built to learn how Godot works: scenes
 | Hosting | [itch.io](https://itch.io/) |
 | Time tracking | WakaTime plugin for Godot (`godot_super-wakatime`) |
 
----
 
-## 🧠 How it was made (and the problems I ran into)
-
-**Player movement.** The player is a `CharacterBody2D`. Gravity is applied every physics frame, and jumping only works when `is_on_floor()` is true, so you can't double-jump in mid-air. If you fall below the map, the level reloads.
-
-**Coins, slimes and spikes.** All three are `Area2D` nodes that listen for `body_entered`. Instead of hard-coding "if this is the player", they check whether the body has a `collect_coin()` or `die()` method. That means any future character can use them without changes.
-
-**Patrolling slimes.** Each slime remembers its starting X position and walks left and right within an exported `patrol_distance` value. It flips its sprite when it turns around. Because the distance is exported, I can tweak it per slime in the editor without touching code.
-
-**Getting it onto the web.** This took the most figuring out:
-
-- Godot 4 web exports only work with the **Compatibility** renderer, so the project uses `gl_compatibility`.
-- I turned **Thread Support off**. Single-threaded exports work on itch.io without special server headers.
-- The exported files must be named **`index.html`** (plus matching `.js`, `.wasm`, `.pck`), and the zip needs `index.html` at the **root**, not inside a folder. Zipping the folder instead of its contents is a very easy mistake.
-- Browsers block `file://` pages, so I test with Godot's built-in "run in browser" button.
-
-
-
----
 YOUR_LICENSE_HERE (for example, MIT). Note that any art you didn't make has its own license.
 
 Made with 💚 by YOUR_NAME_HERE

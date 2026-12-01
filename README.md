@@ -47,9 +47,3 @@ This is a small side-scrolling platformer built to learn how Godot works: scenes
 | Export target | Web (HTML5 + WebAssembly), single-threaded |
 | Hosting | [itch.io](https://itch.io/) |
 | Time tracking | WakaTime plugin for Godot (`godot_super-wakatime`) |
-
-
-YOUR_LICENSE_HERE (for example, MIT). Note that any art you didn't make has its own license.
-
-Made with 💚 by YOUR_NAME_HERE
-

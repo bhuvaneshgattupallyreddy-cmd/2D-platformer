@@ -68,9 +68,6 @@ This is a small side-scrolling platformer built to learn how Godot works: scenes
 
 
 ---
-
-## 📜 License
-
 YOUR_LICENSE_HERE (for example, MIT). Note that any art you didn't make has its own license.
 
 Made with 💚 by YOUR_NAME_HERE
